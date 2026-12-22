@@ -1,16 +1,16 @@
 # Siebly.io Crypto API Examples
 
-This repository contains comprehensive example code for using the Siebly.io Crypto API SDKs with various cryptocurrency exchanges. All examples are written in TypeScript and demonstrate REST API, WebSocket, and authentication patterns.
+This repository contains TypeScript example code for the [Siebly](https://siebly.io/) ([siebly.com](https://siebly.com/)) JavaScript and TypeScript crypto exchange API SDKs, covering REST APIs, WebSockets, and authentication patterns. Full API documentation is at [docs.siebly.com](https://docs.siebly.com/).
 
 ## Supported Exchanges
 
 - **Binance** - Spot, Futures, Portfolio Margin, WebSockets
 - **Bitget** - V2 Classic & V3 UTA, Spot, Futures, WebSockets
-- **Bitmart** - Spot, Futures, WebSockets
 - **Bybit** - V5 API, Spot, Futures, WebSockets
 - **Coinbase** - Advanced Trade, Coinbase App, Institutional APIs
 - **Gate.io** - Spot, Futures, WebSockets
 - **HTX** - Spot, Derivatives, WebSockets, WebSocket API
+- **Hyperliquid** - Perpetuals, Spot, Vaults, WebSockets ([Hyperliquid docs](https://docs.siebly.com/hyperliquid/))
 - **Kraken** - Spot, Derivatives, WebSockets
 - **Kucoin** - Spot, Futures, WebSockets (V1 & Pro V2)
 - **OKX** - Spot, Futures, WebSockets, Multiple Markets (Global/EEA/US)
@@ -115,11 +115,11 @@ This will install all required SDK packages:
 
 - `binance`
 - `bitget-api`
-- `bitmart-api`
 - `bybit-api`
 - `coinbase-api`
 - `gateio-api`
 - `@siebly/htx-api`
+- `@siebly/hyperliquid-api`
 - `@siebly/kraken-api`
 - `kucoin-api`
 - `okx-api`
@@ -137,6 +137,8 @@ export API_KEY="your-api-key"
 export API_SECRET="your-api-secret"
 export API_PASS="your-api-passphrase"  # If required by exchange
 ```
+
+> Security note: whenever you create exchange API keys, enforce strict IP whitelists and grant only the minimum permissions required for the endpoints you call.
 
 **Run an example:**
 
@@ -198,18 +200,18 @@ When adding new examples:
 
 ## SDK Documentation
 
-For detailed SDK documentation and API reference, visit:
+For full API reference and guides, visit [docs.siebly.com](https://docs.siebly.com/) ([siebly.io](https://siebly.io/) | [siebly.com](https://siebly.com/)):
 
-- [Binance SDK](https://github.com/tiagosiebler/binance)
-- [Bitget SDK](https://github.com/tiagosiebler/bitget-api)
-- [Bitmart SDK](https://github.com/tiagosiebler/bitmart-api)
-- [Bybit SDK](https://github.com/tiagosiebler/bybit-api)
-- [Coinbase SDK](https://github.com/tiagosiebler/coinbase-api)
-- [Gate.io SDK](https://github.com/tiagosiebler/gateio-api)
-- [HTX SDK](https://github.com/sieblyio/htx-api)
-- [Kraken SDK](https://github.com/sieblyio/kraken-api)
-- [Kucoin SDK](https://github.com/tiagosiebler/kucoin-api)
-- [OKX SDK](https://github.com/tiagosiebler/okx-api)
+- [Hyperliquid SDK (`@siebly/hyperliquid-api`)](https://github.com/sieblyio/hyperliquid-api) - [Docs](https://docs.siebly.com/hyperliquid/)
+- [Binance SDK (`binance`)](https://github.com/sieblyio/binance) - [Docs](https://docs.siebly.com/binance/)
+- [Bybit SDK (`bybit-api`)](https://github.com/sieblyio/bybit-api) - [Docs](https://docs.siebly.com/bybit/)
+- [OKX SDK (`okx-api`)](https://github.com/sieblyio/okx-api) - [Docs](https://docs.siebly.com/okx/)
+- [Bitget SDK (`bitget-api`)](https://github.com/sieblyio/bitget-api) - [Docs](https://docs.siebly.com/bitget/)
+- [KuCoin SDK (`kucoin-api`)](https://github.com/sieblyio/kucoin-api) - [Docs](https://docs.siebly.com/kucoin/)
+- [Gate.io SDK (`gateio-api`)](https://github.com/sieblyio/gateio-api) - [Docs](https://docs.siebly.com/gateio/)
+- [Coinbase SDK (`coinbase-api`)](https://github.com/sieblyio/coinbase-api) - [Docs](https://docs.siebly.com/coinbase/)
+- [Kraken SDK (`@siebly/kraken-api`)](https://github.com/sieblyio/kraken-api) - [Docs](https://docs.siebly.com/kraken/)
+- [HTX SDK (`@siebly/htx-api`)](https://github.com/sieblyio/htx-api) - [Docs](https://docs.siebly.com/htx/)
 
 ## License
 
