@@ -86,6 +86,13 @@ const EXCHANGE_CONFIGS: Record<string, ExchangeConfig> = {
     excludeFolders: ['apidoc', 'python'],
     repoUrl: 'https://github.com/sieblyio/htx-api.git',
   },
+  hyperliquid: {
+    repoName: 'hyperliquid-api',
+    packageName: '@siebly/hyperliquid-api',
+    destFolder: 'Hyperliquid',
+    excludeFolders: ['apidoc'],
+    repoUrl: 'https://github.com/sieblyio/hyperliquid-api.git',
+  },
   kraken: {
     repoName: 'kraken-api',
     packageName: '@siebly/kraken-api',
@@ -178,6 +185,7 @@ function getExchangeTransformConfig(
       };
 
     case 'htx':
+    case 'hyperliquid':
     case 'kraken':
       return {
         srcImportRegex:

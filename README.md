@@ -75,6 +75,10 @@ examples/
 │       ├── Public/
 │       ├── Private/
 │       └── WebSockets/
+├── Hyperliquid/
+│   ├── Rest/
+│   └── Websocket/
+│       └── WS-API/
 ├── Kraken/
 │   ├── Spot/
 │   │   ├── Public/
