@@ -40,11 +40,11 @@
     "glob": "^8.1.0",
     "prettier": "^3.1.0",
     "ts-node": "^10.9.1",
-    "tsx": "^4.7.0",
+    "tsx": "^4.23.16",
     "typescript": "^5.2.2"
   },
   "dependencies": {
-    "@siebly/htx-api": "^1.0.0",
+    "@siebly/htx-api": "^1.2.0",
     "@siebly/hyperliquid-api": "^1.1.0",
     "@siebly/kraken-api": "^1.1.3",
     "binance": "^3.6.1",
